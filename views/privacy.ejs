@@ -1,0 +1,25 @@
+<%- include('./partials/head') %>
+<%- include('./partials/navbar') %>
+<section class="section inner-hero-section"><div class="container text-center"><div class="reveal"><span class="section-label">Legal</span><h1 class="section-title"><span class="gradient-text">Privacy Policy</span></h1><p class="section-subtitle center-text">Last updated: January 1, 2026</p></div></div></section>
+<section class="section" style="padding-top:20px;"><div class="container"><div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:28px;">
+  <% [{
+    title:'1. Information We Collect',
+    text:'We collect information you provide directly to us, such as when you create an account or contact support. We may also collect device information, usage data, and transaction metadata to improve security and performance.'
+  },{
+    title:'2. How We Use Your Information',
+    text:'We use the information to provide, maintain, and improve our services; process transactions; send technical notices and support messages; detect and prevent fraud; and comply with legal obligations.'
+  },{
+    title:'3. Data Security',
+    text:'Cyberbotic uses industry-standard encryption and AI-powered threat detection to safeguard your personal data. Private keys are never stored on our servers — they remain solely on your device.'
+  },{
+    title:'4. Sharing of Information',
+    text:'We do not sell, trade, or otherwise transfer your personally identifiable information to third parties without your consent, except as required by law or to provide core wallet services.'
+  },{
+    title:'5. Contact Us',
+    text:'If you have questions about this Privacy Policy, please contact us at hello@cyberbotic.in or write to Cyberbotic Private Limited.'
+  }].forEach(s => { %>
+    <div class="feature-card reveal"><h3 class="feature-title" style="margin-bottom:12px;"><%=s.title%></h3><p class="feature-desc" style="font-size:15px;line-height:1.8;"><%=s.text%></p></div>
+  <% }) %>
+</div></div></section>
+<%- include('./partials/footer') %>
+<%- include('./partials/scripts') %>

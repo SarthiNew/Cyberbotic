@@ -1,0 +1,25 @@
+/* public/css/variables.css */
+:root {
+  --blue-deep:    #0a0f2e;
+  --blue-dark:    #060b22;
+  --blue-mid:     #0d1b4b;
+  --electric:     #1e6fff;
+  --electric2:    #3d8bff;
+  --cyan:         #00d4ff;
+  --neon-green:   #00ff88;
+  --cyber-green:  #00e676;
+  --purple:       #7b2fff;
+  --purple2:      #a855f7;
+  --magenta:      #f72fff;
+  --white:        #ffffff;
+  --gray-100:     #e8eaf0;
+  --gray-300:     #9ca3b0;
+  --gray-500:     #4a5568;
+  --card-bg:      rgba(255,255,255,0.04);
+  --card-border:  rgba(255,255,255,0.08);
+  --glow-blue:    0 0 40px rgba(30,111,255,0.35);
+  --glow-green:   0 0 40px rgba(0,255,136,0.25);
+  --glow-purple:  0 0 40px rgba(123,47,255,0.35);
+  --font-main:    'Space Grotesk', 'Inter', sans-serif;
+  --transition:   all 0.3s ease;
+}

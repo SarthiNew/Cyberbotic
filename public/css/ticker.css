@@ -1,0 +1,21 @@
+/* public/css/ticker.css */
+.ticker-wrap {
+  background: rgba(255,255,255,0.03);
+  border-top: 1px solid rgba(255,255,255,0.06);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  overflow: hidden; padding: 14px 0; margin-top: 72px;
+}
+.ticker-track {
+  display: flex; gap: 60px;
+  animation: ticker 30s linear infinite;
+  width: max-content;
+}
+.ticker-track:hover { animation-play-state: paused; }
+@keyframes ticker { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+.ticker-item { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.ticker-emoji { font-size: 16px; }
+.ticker-symbol { font-size: 13px; font-weight: 700; color: var(--white); }
+.ticker-price  { font-size: 13px; color: var(--gray-300); }
+.ticker-change { font-size: 12px; font-weight: 600; }
+.ticker-change.up { color: var(--neon-green); }
+.ticker-change.dn { color: #ff4d4d; }

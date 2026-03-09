@@ -1,0 +1,68 @@
+<%- include('./partials/head') %>
+<%- include('./partials/navbar') %>
+
+<!-- Security Page -->
+<section class="section inner-hero-section">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Security</span>
+      <h1 class="section-title">Military Grade Security<br/><span class="gradient-text">Powered by AI</span></h1>
+      <p class="section-subtitle center-text">Cyberbotic uses cutting-edge AI algorithms combined with advanced encryption to protect your digital assets 24/7.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section security-section" style="padding-top:0;">
+  <div class="container">
+    <div class="security-grid">
+      <div class="security-content reveal">
+        <h2 class="section-title">How We Protect <span class="gradient-text">Your Assets</span></h2>
+        <p class="section-subtitle">Every layer of Cyberbotic's architecture is designed with security as the first principle, hardened by AI intelligence that never sleeps.</p>
+        <div class="security-features">
+          <% data.securityFeatures.forEach(sf => { %>
+            <div class="security-item">
+              <div class="security-icon"><%= sf.icon %></div>
+              <div>
+                <div class="security-text-title"><%= sf.title %></div>
+                <div class="security-text-desc"><%= sf.desc %></div>
+              </div>
+            </div>
+          <% }) %>
+        </div>
+        <blockquote class="security-quote">
+          "Cyberbotic makes crypto security smarter with artificial intelligence."
+        </blockquote>
+      </div>
+      <div class="security-visual reveal">
+        <div class="shield-container">
+          <div class="shield-bg">🛡️</div>
+          <div class="sec-chip chip-green">✓ AI Shield Active</div>
+          <div class="sec-chip chip-blue">🔐 E2E Encrypted</div>
+          <div class="sec-chip chip-purple">🧬 AI Analysis</div>
+          <div class="sec-chip chip-cyan">👆 Biometric</div>
+        </div>
+        <div class="security-score">
+          <div class="score-label"><span class="score-dot"></span><span>Security Score: 99.99/100</span></div>
+          <div class="score-bar-wrap"><div class="score-bar" style="width:99.99%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="section cta-section">
+  <div class="container">
+    <div class="cta-inner text-center reveal">
+      <h2 class="cta-title">Ready to Secure Your <span class="gradient-text">Crypto?</span></h2>
+      <p class="cta-sub">Download Cyberbotic and activate AI protection today.</p>
+      <div class="cta-btns">
+        <button class="btn-primary btn-large">⬇️ Download Wallet</button>
+        <button class="btn-green btn-large">🚀 Create Your Wallet</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('./partials/footer') %>
+<%- include('./partials/scripts') %>

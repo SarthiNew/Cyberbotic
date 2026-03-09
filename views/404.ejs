@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 – Page Not Found | Cyberbotic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/navbar.css" />
+  <link rel="stylesheet" href="/css/footer.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+</head>
+<body>
+  <%- include('./partials/navbar') %>
+
+  <section class="section" style="min-height:80vh;display:flex;align-items:center;padding-top:140px;">
+    <div class="container text-center">
+      <div class="reveal">
+        <div style="font-size:80px;margin-bottom:24px;">🤖</div>
+        <h1 class="section-title"><span class="gradient-text">404</span> – Page Not Found</h1>
+        <p class="section-subtitle center-text" style="margin:0 auto 36px;">The page you're looking for doesn't exist. Head back to safety.</p>
+        <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:16px;">
+          <a href="/" class="btn-primary">🏠 Go Home</a>
+          <a href="/#features" class="btn-secondary">⚡ Explore Features</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <%- include('./partials/footer') %>
+  <script src="/js/animations.js"></script>
+  <script src="/js/navbar.js"></script>
+</body>
+</html>

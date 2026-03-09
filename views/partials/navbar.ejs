@@ -1,0 +1,28 @@
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">
+      <img src="/images/logo.png" alt="Cyberbotic Logo" class="logo-img">
+    </a>
+    <div class="nav-links" id="navLinks">
+      <% data.navLinks.forEach(link=> { %>
+        <a href="<%= link.href %>">
+          <%= link.label %>
+        </a>
+        <% }) %>
+    </div>
+    <button class="nav-cta" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">
+      Download Wallet
+    </button>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <% data.navLinks.forEach(link=> { %>
+      <a href="<%= link.href %>" onclick="toggleMenu()">
+        <%= link.label %>
+      </a>
+      <% }) %>
+        <a href="#cta" onclick="toggleMenu()">Download Wallet</a>
+  </div>
+</nav>

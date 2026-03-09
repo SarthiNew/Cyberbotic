@@ -1,0 +1,60 @@
+<%- include('./partials/head') %>
+<%- include('./partials/navbar') %>
+
+<section class="section inner-hero-section">
+  <div class="container text-center">
+    <div class="reveal">
+      <span class="section-label">Developers</span>
+      <h1 class="section-title">Build on <span class="gradient-text">Cyberbotic</span></h1>
+      <p class="section-subtitle center-text">Integrate Cyberbotic's AI-powered wallet into your dApp using our developer SDK, APIs, and Web3 tools.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:40px;">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">⚡</div>
+        <h3 class="feature-title">REST API</h3>
+        <p class="feature-desc">Connect your application to Cyberbotic's backend with our fully documented REST API. Supports wallet creation, transaction signing, and balance queries.</p>
+        <div class="code-block"><code>GET /api/status<br/>GET /api/chains<br/>GET /api/ticker<br/>POST /api/contact</code></div>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📦</div>
+        <h3 class="feature-title">JavaScript SDK</h3>
+        <p class="feature-desc">Our npm package makes it easy to integrate Cyberbotic wallet into any Web3 dApp with just a few lines of code.</p>
+        <div class="code-block"><code>npm install @cyberbotic/sdk<br/><br/>import { CyberboticWallet } from '@cyberbotic/sdk';<br/>const wallet = new CyberboticWallet();</code></div>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔌</div>
+        <h3 class="feature-title">WalletConnect</h3>
+        <p class="feature-desc">Full WalletConnect v2 support for seamless dApp connections. Let users connect Cyberbotic to any compatible Web3 application.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🛡️</div>
+        <h3 class="feature-title">Security API</h3>
+        <p class="feature-desc">Access Cyberbotic's AI threat detection engine via API. Analyze smart contracts and transactions for security risks before execution.</p>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top:48px;">
+      <a href="<%= data.brand.github %>" target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex;align-items:center;gap:8px;padding:14px 32px;">⚙️ View on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section id="cta" class="section cta-section">
+  <div class="container">
+    <div class="cta-inner text-center reveal">
+      <h2 class="cta-title">Start Building on <span class="gradient-text">Cyberbotic</span></h2>
+      <p class="cta-sub">Join our developer community and build the future of Web3 in India.</p>
+      <div class="cta-btns">
+        <a href="<%= data.brand.github %>" target="_blank" class="btn-primary btn-large">⚙️ GitHub Docs</a>
+        <a href="<%= data.brand.discord %>" target="_blank" class="btn-secondary btn-large">💬 Developer Discord</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('./partials/footer') %>
+<%- include('./partials/scripts') %>

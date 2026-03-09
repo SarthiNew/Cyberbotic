@@ -1,0 +1,58 @@
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="/" class="nav-logo footer-logo">
+          <img src="/images/logo.png" alt="Cyberbotic Logo" class="logo-img">
+        </a>
+        <p class="footer-brand-desc">
+          <strong>
+            <%= data.brand.company %>
+          </strong><br />
+          India's first AI-powered cryptocurrency wallet delivering next-generation security, intelligent transaction
+          monitoring, and seamless Web3 access.
+        </p>
+        <div class="footer-social">
+          <a href="<%= data.brand.twitter %>" class="footer-soc-btn" title="Twitter" target="_blank"
+            rel="noopener">🐦</a>
+          <a href="<%= data.brand.telegram %>" class="footer-soc-btn" title="Telegram" target="_blank"
+            rel="noopener">✈️</a>
+          <a href="<%= data.brand.linkedin %>" class="footer-soc-btn" title="LinkedIn" target="_blank"
+            rel="noopener">💼</a>
+          <a href="<%= data.brand.youtube %>" class="footer-soc-btn" title="YouTube" target="_blank"
+            rel="noopener">▶️</a>
+          <a href="<%= data.brand.github %>" class="footer-soc-btn" title="GitHub" target="_blank" rel="noopener">⚙️</a>
+        </div>
+      </div>
+
+      <!-- Link columns -->
+      <% Object.entries(data.footerLinks).forEach(([col, links])=> { %>
+        <div class="footer-col">
+          <div class="footer-col-title">
+            <%= col %>
+          </div>
+          <div class="footer-links">
+            <% links.forEach(l=> { %>
+              <a href="<%= l.href %>">
+                <%= l.label %>
+              </a>
+              <% }) %>
+          </div>
+        </div>
+        <% }) %>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        © <%= data.brand.year %>
+          <%= data.brand.company %>. All rights reserved. 🇮🇳 Made in India
+      </div>
+      <div class="footer-legal">
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/security">Security</a>
+      </div>
+    </div>
+  </div>
+</footer>

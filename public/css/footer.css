@@ -1,0 +1,27 @@
+/* public/css/footer.css */
+footer {
+  background: #03060f;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding: 70px 0 30px;
+}
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 56px; }
+.footer-logo  { margin-bottom: 16px; }
+.footer-brand-desc { font-size: 14px; color: var(--gray-300); line-height: 1.7; margin: 16px 0 24px; }
+.footer-social { display: flex; gap: 12px; }
+.footer-soc-btn {
+  width: 38px; height: 38px; border-radius: 10px;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px; transition: var(--transition); cursor: pointer;
+  text-decoration: none;
+}
+.footer-soc-btn:hover { background: rgba(30,111,255,0.15); border-color: rgba(30,111,255,0.3); transform: translateY(-2px); }
+.footer-col-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; color: var(--gray-100); }
+.footer-links { display: flex; flex-direction: column; gap: 12px; }
+.footer-links a { font-size: 14px; color: var(--gray-300); transition: color 0.2s; }
+.footer-links a:hover { color: var(--white); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding-top: 28px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.footer-copy   { font-size: 13px; color: var(--gray-500); }
+.footer-legal  { display: flex; gap: 24px; }
+.footer-legal a { font-size: 13px; color: var(--gray-500); transition: color 0.2s; }
+.footer-legal a:hover { color: var(--gray-300); }

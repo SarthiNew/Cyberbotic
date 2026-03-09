@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <meta name="description" content="<%= meta.description %>" />
+  <meta name="keywords"    content="<%= meta.keywords %>"    />
+  <meta name="author"      content="Cyberbotic Private Limited" />
+  <!-- Open Graph -->
+  <meta property="og:title"       content="<%= title %>"            />
+  <meta property="og:description" content="<%= meta.description %>" />
+  <meta property="og:url"         content="<%= meta.url %>"         />
+  <meta property="og:type"        content="website"                  />
+  <meta property="og:image"       content="<%= meta.image %>"       />
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image"      />
+  <meta name="twitter:title"       content="<%= title %>"            />
+  <meta name="twitter:description" content="<%= meta.description %>" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Styles -->
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css"      />
+  <link rel="stylesheet" href="/css/navbar.css"    />
+  <link rel="stylesheet" href="/css/ticker.css"    />
+  <link rel="stylesheet" href="/css/hero.css"      />
+  <link rel="stylesheet" href="/css/sections.css"  />
+  <link rel="stylesheet" href="/css/footer.css"    />
+  <link rel="stylesheet" href="/css/animations.css"/>
+  <link rel="stylesheet" href="/css/responsive.css"/>
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+</head>
+<body>
+
+  <%- include('../partials/navbar') %>
+  <%- include('../partials/ticker') %>
+  <%- body %>
+  <%- include('../partials/footer') %>
+
+  <!-- Scripts -->
+  <script src="/js/particles.js"></script>
+  <script src="/js/animations.js"></script>
+  <script src="/js/navbar.js"></script>
+  <script src="/js/ticker.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

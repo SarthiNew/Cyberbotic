@@ -1,0 +1,59 @@
+<%- include('./partials/head') %>
+<%- include('./partials/navbar') %>
+
+<section class="section inner-hero-section">
+  <div class="container text-center">
+    <div class="reveal">
+      <span class="section-label">Whitepaper</span>
+      <h1 class="section-title"><span class="gradient-text">Cyberbotic</span> Whitepaper</h1>
+      <p class="section-subtitle center-text">Technical documentation covering AI security models, blockchain integration architecture, and the future roadmap.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:40px;">
+  <div class="container">
+    <div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:32px;">
+      <% [{
+          num:'01', title:'Introduction',
+          text:'Cyberbotic is the first AI-powered cryptocurrency wallet built for the Indian market and designed for global users. This whitepaper outlines the technical architecture, AI security model, and vision behind the platform.'
+        },{
+          num:'02', title:'AI Security Architecture',
+          text:'The Cyberbotic AI Engine runs on a proprietary machine learning model trained on millions of on-chain transactions. It detects anomalies, phishing patterns, and suspicious contract interactions in real-time using behavioral analysis.'
+        },{
+          num:'03', title:'Multi-Chain Infrastructure',
+          text:'Cyberbotic uses a unified key management system supporting multiple blockchain networks. A single HD wallet seed generates chain-specific keys for Bitcoin, Ethereum, Solana, BNB Chain, and more using BIP-44 derivation paths.'
+        },{
+          num:'04', title:'Privacy & Encryption',
+          text:'All sensitive data is encrypted with AES-256 locally on the device. Private keys never leave the user device unencrypted. Biometric authentication adds an additional layer of protection at the hardware level.'
+        },{
+          num:'05', title:'Roadmap',
+          text:'Q1 2026: Beta launch. Q2 2026: Multi-chain DeFi integration. Q3 2026: AI Portfolio Advisor. Q4 2026: Institutional wallet features and Web3 identity system.'
+        }].forEach(sec => { %>
+        <div class="feature-card reveal">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px;">
+            <div style="font-size:28px;font-weight:800;background:linear-gradient(90deg,var(--electric),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;"><%=sec.num%></div>
+            <h3 class="feature-title" style="margin:0;"><%=sec.title%></h3>
+          </div>
+          <p class="feature-desc" style="font-size:15px;line-height:1.8;"><%=sec.text%></p>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section id="cta" class="section cta-section">
+  <div class="container">
+    <div class="cta-inner text-center reveal">
+      <h2 class="cta-title">Ready to Get <span class="gradient-text">Started?</span></h2>
+      <p class="cta-sub">Download Cyberbotic and experience India's first AI-powered crypto wallet.</p>
+      <div class="cta-btns">
+        <button class="btn-primary btn-large">⬇️ Download Wallet</button>
+        <button class="btn-green btn-large">🚀 Create Your Wallet</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('./partials/footer') %>
+<%- include('./partials/scripts') %>

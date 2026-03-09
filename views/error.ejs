@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Server Error | Cyberbotic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/navbar.css" />
+  <link rel="stylesheet" href="/css/footer.css" />
+</head>
+<body>
+  <section class="section" style="min-height:80vh;display:flex;align-items:center;padding-top:140px;">
+    <div class="container text-center">
+      <div style="font-size:60px;margin-bottom:20px;">⚠️</div>
+      <h1 class="section-title"><span class="gradient-text">Server Error</span></h1>
+      <p class="section-subtitle center-text" style="margin:0 auto 20px;">
+        <%= message || 'Something went wrong. Please try again.' %>
+      </p>
+      <a href="/" class="btn-primary" style="margin-top:16px;">🏠 Go Home</a>
+    </div>
+  </section>
+  <script src="/js/animations.js"></script>
+</body>
+</html>

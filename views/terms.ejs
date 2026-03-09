@@ -1,0 +1,25 @@
+<%- include('./partials/head') %>
+<%- include('./partials/navbar') %>
+<section class="section inner-hero-section"><div class="container text-center"><div class="reveal"><span class="section-label">Legal</span><h1 class="section-title"><span class="gradient-text">Terms of Service</span></h1><p class="section-subtitle center-text">Last updated: January 1, 2026</p></div></div></section>
+<section class="section" style="padding-top:20px;"><div class="container"><div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:28px;">
+  <% [{
+    title:'1. Acceptance of Terms',
+    text:'By accessing or using Cyberbotic Wallet, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree, please do not use our services.'
+  },{
+    title:'2. Use of Service',
+    text:'Cyberbotic provides a non-custodial cryptocurrency wallet. You are solely responsible for maintaining the security of your private keys and seed phrase. We cannot recover lost keys or access your funds.'
+  },{
+    title:'3. Prohibited Activities',
+    text:'You may not use Cyberbotic for any unlawful purpose, money laundering, fraud, or to violate any regulations. We reserve the right to suspend accounts found in violation of these terms.'
+  },{
+    title:'4. Disclaimer of Warranties',
+    text:'Cyberbotic Wallet is provided "as is" without warranty of any kind. Cryptocurrency investments carry risk. Cyberbotic is not responsible for any financial losses resulting from market volatility or user error.'
+  },{
+    title:'5. Governing Law',
+    text:'These Terms shall be governed by the laws of India. Any disputes arising from use of Cyberbotic shall be subject to the exclusive jurisdiction of courts in India.'
+  }].forEach(s => { %>
+    <div class="feature-card reveal"><h3 class="feature-title" style="margin-bottom:12px;"><%=s.title%></h3><p class="feature-desc" style="font-size:15px;line-height:1.8;"><%=s.text%></p></div>
+  <% }) %>
+</div></div></section>
+<%- include('./partials/footer') %>
+<%- include('./partials/scripts') %>

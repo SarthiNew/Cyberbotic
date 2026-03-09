@@ -1,0 +1,291 @@
+<!-- ABOUT -->
+<section id="about" class="section about-section">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-visual reveal">
+        <div class="about-card">
+          <span class="section-label">About Cyberbotic</span>
+          <h3 class="about-card-title">Built in India.<br/><span class="gradient-text">Built for the World.</span></h3>
+          <p class="about-card-text">India's most advanced AI-driven crypto wallet — integrating artificial intelligence with blockchain technology for a smarter, safer Web3 ecosystem.</p>
+          <div class="about-stat-grid">
+            <% data.stats.forEach(s => { %>
+              <div class="about-stat">
+                <div class="about-stat-value"><%= s.value %></div>
+                <div class="about-stat-label"><%= s.label %></div>
+              </div>
+            <% }) %>
+          </div>
+          <div class="floating-badge badge1">
+            <span>🤖</span>
+            <div>
+              <div class="badge-title green">AI Shield Active</div>
+              <div class="badge-sub">0 threats detected</div>
+            </div>
+          </div>
+          <div class="floating-badge badge2">
+            <span>🇮🇳</span>
+            <div>
+              <div class="badge-title">Made in India</div>
+              <div class="badge-sub">For the world</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <span class="section-label">Next Generation</span>
+        <h2 class="section-title">Next Generation <span class="gradient-text">AI Crypto Wallet</span></h2>
+        <p class="about-para">
+          Cyberbotic is an advanced AI-driven cryptocurrency wallet built to redefine digital asset security
+          and user experience. Developed by <strong>Cyberbotic Private Limited</strong>, the wallet integrates
+          artificial intelligence with blockchain technology to create a smarter and safer Web3 ecosystem.
+        </p>
+        <p class="about-para">
+          Cyberbotic continuously monitors transactions, detects suspicious behavior, and protects user
+          funds using advanced AI security models — giving you full peace of mind every time you transact.
+        </p>
+        <div class="about-highlights">
+          <div class="about-highlight blue"><span>🧠</span> Advanced AI security models built into every transaction</div>
+          <div class="about-highlight green"><span>🔗</span> Seamless multi-chain portfolio management</div>
+          <div class="about-highlight purple"><span>🌐</span> Full Web3, DeFi and NFT ecosystem access</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="section features-section">
+  <div class="container">
+    <div class="section-intro text-center reveal">
+      <span class="section-label">Key Features</span>
+      <h2 class="section-title">Powerful Features Built for the <span class="gradient-text">Future of Web3</span></h2>
+      <p class="section-subtitle center-text">Every feature is engineered with AI at its core, delivering unmatched security and seamless blockchain experiences.</p>
+    </div>
+    <div class="features-grid">
+      <% data.features.forEach((f, i) => { %>
+        <div class="feature-card reveal" style="animation-delay:<%= i * 0.07 %>s">
+          <div class="feature-icon"><%= f.icon %></div>
+          <h3 class="feature-title"><%= f.title %></h3>
+          <p class="feature-desc"><%= f.desc %></p>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY -->
+<section id="security" class="section security-section">
+  <div class="container">
+    <div class="security-grid">
+      <div class="security-content reveal">
+        <span class="section-label">Security</span>
+        <h2 class="section-title">Military Grade Security <span class="gradient-text">Powered by AI</span></h2>
+        <p class="section-subtitle">Cyberbotic uses cutting-edge AI algorithms combined with advanced encryption to protect digital assets from hacks, phishing, and unauthorized access.</p>
+        <div class="security-features">
+          <% data.securityFeatures.forEach(sf => { %>
+            <div class="security-item">
+              <div class="security-icon"><%= sf.icon %></div>
+              <div>
+                <div class="security-text-title"><%= sf.title %></div>
+                <div class="security-text-desc"><%= sf.desc %></div>
+              </div>
+            </div>
+          <% }) %>
+        </div>
+        <blockquote class="security-quote">
+          "Cyberbotic makes crypto security smarter with artificial intelligence."
+        </blockquote>
+      </div>
+      <div class="security-visual reveal">
+        <div class="shield-container">
+          <div class="shield-bg">🛡️</div>
+          <div class="sec-chip chip-green">✓ AI Shield Active</div>
+          <div class="sec-chip chip-blue">🔐 E2E Encrypted</div>
+          <div class="sec-chip chip-purple">🧬 AI Analysis</div>
+          <div class="sec-chip chip-cyan">👆 Biometric</div>
+        </div>
+        <div class="security-score">
+          <div class="score-label">
+            <span class="score-dot"></span>
+            <span>Security Score: 99.99/100</span>
+          </div>
+          <div class="score-bar-wrap">
+            <div class="score-bar" style="width:99.99%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOCKCHAINS -->
+<section id="blockchains" class="section chains-section">
+  <div class="container">
+    <div class="section-intro text-center reveal">
+      <span class="section-label">Supported Networks</span>
+      <h2 class="section-title">One Wallet. <span class="gradient-text">Multiple Blockchains.</span></h2>
+      <p class="section-subtitle center-text">Manage thousands of crypto assets across multiple blockchain networks from a single intelligent wallet.</p>
+    </div>
+    <div class="chains-grid">
+      <% data.chains.forEach((c, i) => { %>
+        <div class="chain-card reveal" style="animation-delay:<%= i * 0.08 %>s">
+          <div class="chain-icon"><%= c.icon %></div>
+          <div class="chain-name"><%= c.name %></div>
+          <div class="chain-tag"><%= c.symbol %> • <%= c.tag %></div>
+        </div>
+      <% }) %>
+    </div>
+    <p class="chains-footer reveal">+ Hundreds more tokens and networks supported</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="section how-section">
+  <div class="container">
+    <div class="section-intro text-center reveal">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-title">Get Started in <span class="gradient-text">4 Simple Steps</span></h2>
+      <p class="section-subtitle center-text">From download to your first trade — Cyberbotic makes it incredibly simple.</p>
+    </div>
+    <div class="steps-grid">
+      <% data.steps.forEach((step, i) => { %>
+        <div class="step-card reveal" style="animation-delay:<%= i * 0.1 %>s">
+          <div class="step-number-wrap">
+            <span class="step-icon-big"><%= step.icon %></span>
+          </div>
+          <div class="step-num-label">0<%= i + 1 %></div>
+          <h3 class="step-title"><%= step.title %></h3>
+          <p class="step-desc"><%= step.desc %></p>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<!-- MOBILE APP -->
+<section id="app" class="section app-section">
+  <div class="container">
+    <div class="app-grid">
+      <div class="app-content reveal">
+        <span class="section-label">Mobile App</span>
+        <h2 class="section-title">Your Complete <span class="gradient-text">Web3 Wallet</span></h2>
+        <p class="section-subtitle">Send, receive, swap, and store cryptocurrencies securely using Cyberbotic's intelligent AI-powered wallet.</p>
+        <div class="app-features">
+          <div class="app-feature"><div class="app-feature-icon">💸</div><div><div class="app-feature-title">Send & Receive Crypto</div><div class="app-feature-desc">Instant transfers with AI-verified destinations and real-time fee optimization</div></div></div>
+          <div class="app-feature"><div class="app-feature-icon">🔄</div><div><div class="app-feature-title">Cross-Chain Swap</div><div class="app-feature-desc">Swap between 1000+ tokens across multiple blockchains with best rates</div></div></div>
+          <div class="app-feature"><div class="app-feature-icon">📊</div><div><div class="app-feature-title">Portfolio Dashboard</div><div class="app-feature-desc">Track your entire crypto portfolio with real-time P&amp;L and AI insights</div></div></div>
+          <div class="app-feature"><div class="app-feature-icon">🔔</div><div><div class="app-feature-title">AI Alert System</div><div class="app-feature-desc">Instant push notifications for price movements, threats, and opportunities</div></div></div>
+        </div>
+        <div class="app-btns">
+          <div class="app-btn"><div class="app-btn-icon">🤖</div><div class="app-btn-text"><div class="app-btn-sub">Get it on</div><div class="app-btn-name">Google Play</div></div></div>
+          <div class="app-btn"><div class="app-btn-icon">🍎</div><div class="app-btn-text"><div class="app-btn-sub">Download on the</div><div class="app-btn-name">App Store</div></div></div>
+        </div>
+      </div>
+      <div class="app-visual reveal">
+        <div class="dual-phones">
+          <div class="back-phone">
+            <div style="padding:18px;display:flex;flex-direction:column;gap:10px;">
+              <div style="font-size:11px;color:var(--gray-300);text-align:center;">DeFi Portfolio</div>
+              <div class="defi-card"><div class="defi-label">Staking Rewards</div><div class="defi-value">+12.4%</div><div class="defi-sub">APY</div></div>
+              <div class="defi-list">
+                <div class="defi-row"><span>ETH Staked</span><span class="green-text">+8.2%</span></div>
+                <div class="defi-row"><span>BNB Pool</span><span class="green-text">+14.1%</span></div>
+                <div class="defi-row"><span>SOL Yield</span><span class="green-text">+18.6%</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="front-phone">
+            <div class="fp-notch"></div>
+            <div style="padding:0 14px 14px;display:flex;flex-direction:column;gap:10px;">
+              <div class="fp-header"><span>NFT Gallery</span><span class="fp-badge">12 NFTs</span></div>
+              <div class="nft-grid">
+                <div class="nft-cell art">🎨</div>
+                <div class="nft-cell robot">🤖</div>
+                <div class="nft-cell globe">🌐</div>
+                <div class="nft-cell gem">💎</div>
+              </div>
+              <div class="fp-ai-note">🤖 AI detected 0 suspicious contracts</div>
+              <div class="fp-actions">
+                <div class="fp-btn-primary">Mint NFT</div>
+                <div class="fp-btn-secondary">Browse</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CYBERBOTIC -->
+<section id="why" class="section why-section">
+  <div class="container">
+    <div class="section-intro text-center reveal">
+      <span class="section-label">Why Us</span>
+      <h2 class="section-title">Why Choose <span class="gradient-text">Cyberbotic Wallet?</span></h2>
+      <p class="section-subtitle center-text">We're not just building a wallet — we're building the future of AI-powered crypto security for India and the world.</p>
+    </div>
+    <div class="why-grid">
+      <% data.whyPoints.forEach((w, i) => { %>
+        <div class="why-card reveal" style="animation-delay:<%= i * 0.07 %>s">
+          <div class="why-card-icon"><%= w.icon %></div>
+          <div class="why-card-title"><%= w.title %></div>
+          <div class="why-card-desc"><%= w.desc %></div>
+          <% if (w.badge) { %><div class="why-badge"><%= w.badge %></div><% } %>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY -->
+<section id="community" class="section community-section">
+  <div class="container">
+    <div class="community-inner text-center reveal">
+      <span class="section-label">Community</span>
+      <h2 class="section-title">Join the <span class="gradient-text">Cyberbotic Community</span></h2>
+      <p class="community-text">
+        Cyberbotic is building a secure and intelligent Web3 ecosystem trusted by crypto users,
+        developers, and blockchain innovators across India and beyond.
+      </p>
+      <div class="social-grid">
+        <% data.socials.forEach(s => { %>
+          <a href="<%= s.href %>" target="_blank" rel="noopener" class="social-card <%= s.cls %>">
+            <div class="social-icon"><%= s.icon %></div>
+            <div>
+              <div class="social-name"><%= s.platform %></div>
+              <div class="social-handle"><%= s.handle %></div>
+            </div>
+          </a>
+        <% }) %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="section cta-section">
+  <div class="container">
+    <div class="cta-inner text-center reveal">
+      <div class="hero-badge" style="margin:0 auto 28px;width:fit-content;">🚀 India's First AI-Powered Wallet</div>
+      <h2 class="cta-title">
+        Join the Future of<br/>
+        <span class="gradient-text">AI-Powered Crypto Security</span>
+      </h2>
+      <p class="cta-sub">Start protecting your digital assets with Cyberbotic — the smarter, safer way to manage crypto.</p>
+      <div class="cta-btns">
+        <button class="btn-primary btn-large">⬇️ Download Wallet</button>
+        <button class="btn-green btn-large">🚀 Create Your Wallet</button>
+      </div>
+      <div class="cta-stats">
+        <div class="cta-stat"><div class="cta-stat-val">99.99%</div><div class="cta-stat-label">Hack Resistance</div></div>
+        <div class="cta-stat"><div class="cta-stat-val">8+</div><div class="cta-stat-label">Blockchains</div></div>
+        <div class="cta-stat"><div class="cta-stat-val">24/7</div><div class="cta-stat-label">AI Monitoring</div></div>
+        <div class="cta-stat"><div class="cta-stat-val">#1</div><div class="cta-stat-label">in India</div></div>
+      </div>
+    </div>
+  </div>
+</section>

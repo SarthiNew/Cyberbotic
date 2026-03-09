@@ -1,0 +1,61 @@
+<%- include('./partials/head') %>
+<%- include('./partials/navbar') %>
+
+<section class="section inner-hero-section">
+  <div class="container text-center">
+    <div class="reveal">
+      <span class="section-label">About</span>
+      <h1 class="section-title">About <span class="gradient-text">Cyberbotic</span></h1>
+      <p class="section-subtitle center-text">We're on a mission to make crypto safe, smart, and accessible for every Indian and beyond.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section about-section" style="padding-top:0;">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-card">
+          <span class="section-label">Our Story</span>
+          <h3 class="about-card-title">India's <span class="gradient-text">Crypto Future</span></h3>
+          <p class="about-card-text">Founded by a team of blockchain engineers, AI researchers, and security experts — Cyberbotic is reimagining what a crypto wallet can be.</p>
+          <div class="about-stat-grid">
+            <% data.stats.forEach(s => { %>
+              <div class="about-stat">
+                <div class="about-stat-value"><%= s.value %></div>
+                <div class="about-stat-label"><%= s.label %></div>
+              </div>
+            <% }) %>
+          </div>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <h2 class="section-title">Next Generation <span class="gradient-text">AI Crypto Wallet</span></h2>
+        <p class="about-para">Cyberbotic is an advanced AI-driven cryptocurrency wallet built to redefine digital asset security and user experience. Developed by <strong>Cyberbotic Private Limited</strong>, we integrate artificial intelligence with blockchain technology to create a smarter and safer Web3 ecosystem.</p>
+        <p class="about-para">Our mission is to give every user — from first-time crypto buyers to professional traders — the most intelligent and secure wallet available, built right here in India.</p>
+        <p class="about-para">Cyberbotic continuously monitors transactions, detects suspicious behavior, and protects user funds using advanced AI security models — giving you full peace of mind every time you transact.</p>
+        <div class="about-highlights">
+          <div class="about-highlight blue"><span>🧠</span> Advanced AI security models</div>
+          <div class="about-highlight green"><span>🔗</span> Multi-chain portfolio management</div>
+          <div class="about-highlight purple"><span>🌐</span> Full Web3, DeFi and NFT access</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta" class="section cta-section">
+  <div class="container">
+    <div class="cta-inner text-center reveal">
+      <h2 class="cta-title">Be Part of India's <span class="gradient-text">Web3 Revolution</span></h2>
+      <p class="cta-sub">Join thousands of users already securing their crypto with Cyberbotic.</p>
+      <div class="cta-btns">
+        <button class="btn-primary btn-large">⬇️ Download Wallet</button>
+        <button class="btn-green btn-large">🚀 Create Your Wallet</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('./partials/footer') %>
+<%- include('./partials/scripts') %>

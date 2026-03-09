@@ -1,0 +1,13 @@
+<div class="ticker-wrap" id="tickerWrap">
+  <div class="ticker-track" id="tickerTrack">
+    <% const allTickers = [...data.ticker, ...data.ticker]; %>
+    <% allTickers.forEach(t => { %>
+      <div class="ticker-item" data-symbol="<%= t.symbol %>" data-base="<%= t.basePrice %>">
+        <span class="ticker-emoji"><%= t.icon %></span>
+        <span class="ticker-symbol"><%= t.symbol %></span>
+        <span class="ticker-price">$<%= t.basePrice.toLocaleString() %></span>
+        <span class="ticker-change <%= t.up ? 'up' : 'dn' %>"><%= t.change %></span>
+      </div>
+    <% }) %>
+  </div>
+</div>
